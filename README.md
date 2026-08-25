@@ -192,7 +192,7 @@ The Hugging Face API token is configured as an environment variable on the hosti
 
 ### Image History
 
-![Image History](screenshots/image-History.png)
+![Image History](screenshots/Image-History.png)
 
 ### Deployment
 

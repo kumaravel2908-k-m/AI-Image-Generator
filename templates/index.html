@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Image Generator</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AI Image Generator</h1>
+
+        <p class="subtitle">
+            Turn your imagination into an image
+        </p>
+
+        <div class="generator-box">
+
+            <label for="prompt">
+                Enter your image prompt
+            </label>
+
+            <textarea
+                id="prompt"
+                placeholder="Describe the image you want to generate..."
+                rows="4"></textarea>
+
+            <button id="generate-btn">
+                Generate Image
+            </button>
+
+            <div id="loading" class="loading hidden">
+                Generating your image...
+            </div>
+
+            <div id="error-message" class="error hidden"></div>
+
+            <!-- Current generated image -->
+            <div id="image-container"
+                 class="image-container hidden">
+
+                <h2>Generated Image</h2>
+
+                <img id="generated-image"
+                     src=""
+                     alt="Generated image">
+
+                <a id="download-btn"
+                   class="download-btn"
+                   href="#"
+                   download="generated-image.png">
+                    Download Image
+                </a>
+
+            </div>
+
+            <!-- Image History -->
+            <div id="history-section" class="hidden">
+
+                <h2>Image History</h2>
+
+                <div id="history-container"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>

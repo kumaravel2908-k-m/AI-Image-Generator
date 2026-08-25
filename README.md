@@ -188,11 +188,11 @@ The Hugging Face API token is configured as an environment variable on the hosti
 
 ### Generated Image
 
-![AI Generated Image](screenshots/generated-image.png)
+![AI Generated Image](screenshots/Generated-image.png)
 
 ### Image History
 
-![Image History](screenshots/image-history.png)
+![Image History](screenshots/image-History.png)
 
 ### Deployment
 
